@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição de Candidaturas | Eleições CAEcon-Ceilândia 2026 - UnDF</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        undf: {
+                            navy: '#0B2545',      // Azul marinho institucional profundo
+                            blue: '#134074',      // Azul institucional secundário
+                            light: '#EEF4ED',     // Fundo suave
+                            green: '#1B6B50',     // Verde institucional / Economia
+                            gold: '#C59B27',      // Dourado sutil acadêmico
+                            goldLight: '#FBF7EB'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #F4F6F9;
+            color: #1E293B;
+        }
+        .form-card-shadow {
+            box-shadow: 0 10px 30px -5px rgba(11, 37, 69, 0.08), 0 4px 12px -2px rgba(11, 37, 69, 0.04);
+        }
+        /* Estilos específicos para impressão do comprovante */
+        @media print {
+            body {
+                background-color: #FFFFFF !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-only-container {
+                box-shadow: none !important;
+                border: 1px solid #CBD5E1 !important;
+                margin: 0 !important;
+                padding: 20px !important;
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-undf-navy selection:text-white">
+
+    <!-- Faixa Institucional Superior -->
+    <div class="bg-undf-navy text-white py-2.5 px-4 border-b-4 border-undf-gold no-print">
+        <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+            <div class="flex items-center gap-2 font-medium tracking-wide">
+                <span class="inline-block w-2 h-2 rounded-full bg-undf-gold"></span>
+                <span>UNIVERSIDADE DO DISTRITO FEDERAL PROF. JORGE AMAURY MAIA NUNES (UnDF)</span>
+            </div>
+            <span class="text-slate-300 font-semibold">Campus Ceilândia • Processo Eleitoral 2026</span>
+        </div>
+    </div>
+
+    <!-- Container Principal -->
+    <main class="flex-grow max-w-4xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10">
+
+        <!-- Cabeçalho Institucional do Formulário -->
+        <header id="form-header" class="bg-white rounded-2xl form-card-shadow border border-slate-200/80 overflow-hidden mb-6">
+            <div class="bg-gradient-to-r from-undf-navy via-undf-blue to-undf-navy p-6 sm:p-8 text-white relative overflow-hidden">
+                <!-- Elemento decorativo sutil -->
+                <div class="absolute -right-10 -top-10 w-44 h-44 rounded-full bg-white/5 pointer-events-none"></div>
+                <div class="absolute right-20 -bottom-12 w-32 h-32 rounded-full bg-undf-gold/10 pointer-events-none"></div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center gap-4 mb-4">
+                    <div class="w-12 h-12 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center shrink-0 backdrop-blur-sm">
+                        <i data-lucide="landmark" class="w-6 h-6 text-undf-gold"></i>
+                    </div>
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-undf-gold/20 text-amber-200 border border-undf-gold/30 mb-1.5">
+                            Comissão Eleitoral • Bacharelado em Ciências Econômicas
+                        </span>
+                        <h1 class="font-display text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tight leading-snug">
+                            FORMULÁRIO DE INSCRIÇÃO DE CANDIDATURAS
+                        </h1>
+                        <p class="text-amber-300 font-semibold text-sm sm:text-base mt-0.5">
+                            ELEIÇÕES DO CENTRO ACADÊMICO DE ECONOMIA – CAEcon-CEILÂNDIA | 2026
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Descrição Oficial do Formulário -->
+            <div class="p-6 sm:p-8 bg-white text-slate-700 text-sm sm:text-base leading-relaxed space-y-3 border-t border-slate-100">
+                <p>
+                    Este formulário destina-se ao registro de candidaturas para as eleições do <strong>Centro Acadêmico de Economia da Universidade do Distrito Federal Professor Jorge Amaury Maia Nunes (UnDF) – Campus Ceilândia</strong>.
+                </p>
+                <div class="bg-slate-50 border-l-4 border-undf-green rounded-r-xl p-4 my-2">
+                    <p class="font-semibold text-undf-navy mb-1.5">O processo eleitoral contempla duas modalidades de candidatura:</p>
+                    <ul class="list-disc list-inside space-y-1 text-slate-700 ml-1">
+                        <li><strong>Chapa</strong> para Presidência e Vice-Presidência;</li>
+                        <li><strong>Candidatura individual</strong> para o Conselho do Campus.</li>
+                    </ul>
+                </div>
+                <p class="text-slate-600 text-xs sm:text-sm">
+                    As informações fornecidas serão utilizadas pela Comissão Eleitoral exclusivamente para fins de organização, análise e homologação das candidaturas, conforme as disposições do Edital Eleitoral.
+                </p>
+            </div>
+        </header>
+
+        <!-- Barra de Progresso Dinâmica -->
+        <div id="progress-wrapper" class="bg-white rounded-2xl form-card-shadow border border-slate-200/80 p-5 sm:p-6 mb-6 no-print">
+            <div class="flex items-center justify-between text-xs sm:text-sm font-semibold text-undf-navy mb-2.5">
+                <span id="step-indicator-text">Etapa 1 de 4: Identificação da Candidatura</span>
+                <span id="step-percentage" class="text-undf-green font-bold">25%</span>
+            </div>
+            <div class="w-full bg-slate-200 rounded-full h-2.5 overflow-hidden">
+                <div id="progress-bar" class="bg-gradient-to-r from-undf-navy to-undf-green h-2.5 rounded-full transition-all duration-500 ease-out" style="width: 25%"></div>
+            </div>
+            <div class="grid grid-cols-4 gap-2 mt-3 text-[11px] sm:text-xs text-slate-500 font-medium">
+                <div id="step-label-1" class="text-undf-navy font-bold truncate">1. Modalidade</div>
+                <div id="step-label-2" class="text-center truncate">2. Dados da Candidatura</div>
+                <div id="step-label-3" class="text-center truncate">3. Declarações</div>
+                <div id="step-label-4" class="text-right truncate">4. Finalização</div>
+            </div>
+        </div>
+
+        <!-- Alerta de Validação (Substitui alert()) -->
+        <div id="validation-banner" class="hidden mb-6 bg-red-50 border-l-4 border-red-600 p-4 rounded-r-xl shadow-sm transition-all no-print" role="alert">
+            <div class="flex items-start gap-3">
+                <i data-lucide="alert-circle" class="w-5 h-5 text-red-600 shrink-0 mt-0.5"></i>
+                <div>
+                    <h3 class="text-sm font-bold text-red-800">Atenção: Verifique os campos obrigatórios</h3>
+                    <p id="validation-message" class="text-xs sm:text-sm text-red-700 mt-1">
+                        Por favor, preencha todos os campos obrigatórios destacados antes de prosseguir.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- FORMULÁRIO INTERATIVO -->
+        <form id="caecon-form" novalidate class="space-y-6">
+
+            <!-- ===================================================================== -->
+            <!-- SEÇÃO 1 – IDENTIFICAÇÃO DA CANDIDATURA                                -->
+            <!-- ===================================================================== -->
+            <section id="section-1" class="bg-white rounded-2xl form-card-shadow border border-slate-200/80 p-6 sm:p-8 transition-all">
+                <div class="border-b border-slate-200 pb-4 mb-6">
+                    <span class="text-xs font-bold uppercase tracking-wider text-undf-green">Seção 1</span>
+                    <h2 class="font-display text-lg sm:text-xl font-bold text-undf-navy mt-0.5">
+                        IDENTIFICAÇÃO DA CANDIDATURA
+                    </h2>
+                </div>
+
+                <div class="space-y-4">
+                    <label class="block text-sm sm:text-base font-semibold text-slate-800">
+                        1. Qual modalidade de candidatura deseja registrar? <span class="text-red-600">*</span>
+                    </label>
+                    <p class="text-xs text-slate-500 -mt-2">
+                        Selecione uma opção. O formulário direcionará automaticamente para os campos correspondentes.
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+                        <!-- Opção Chapa -->
+                        <label class="relative flex items-start gap-3.5 p-4 sm:p-5 rounded-xl border-2 border-slate-200 cursor-pointer hover:border-undf-blue/60 hover:bg-slate-50/70 transition-all has-[:checked]:border-undf-navy has-[:checked]:bg-blue-50/40">
+                            <input type="radio" name="modalidade" value="chapa" class="mt-1 w-4 h-4 text-undf-navy focus:ring-undf-navy border-slate-300" required>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="users" class="w-4 h-4 text-undf-navy"></i>
+                                    <span class="font-bold text-slate-900 text-sm sm:text-base">Chapa – Presidência e Vice-Presidência</span>
+                                </div>
+                                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                                    Inscrição conjunta para a Diretoria Executiva do CAEcon-Ceilândia, incluindo Plano de Gestão em PDF.
+                                </p>
+                            </div>
+                        </label>
+
+                        <!-- Opção Conselho -->
+                        <label class="relative flex items-start gap-3.5 p-4 sm:p-5 rounded-xl border-2 border-slate-200 cursor-pointer hover:border-undf-green/60 hover:bg-slate-50/70 transition-all has-[:checked]:border-undf-green has-[:checked]:bg-emerald-50/40">
+                            <input type="radio" name="modalidade" value="conselho" class="mt-1 w-4 h-4 text-undf-green focus:ring-undf-green border-slate-300" required>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="user-check" class="w-4 h-4 text-undf-green"></i>
+                                    <span class="font-bold text-slate-900 text-sm sm:text-base">Candidatura individual – Conselho do Campus</span>
+                                </div>
+                                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                                    Inscrição individual de representante discente de Ciências Econômicas para o Conselho do Campus.
+                                </p>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Botões de Navegação Seção 1 -->
+                <div class="mt-8 pt-5 border-t border-slate-100 flex justify-end">
+                    <button type="button" onclick="nextFromSection1()" class="inline-flex items-center justify-center gap-2 bg-undf-navy hover:bg-undf-blue text-white font-semibold px-6 py-3 rounded-xl shadow-sm transition-all cursor-pointer w-full sm:w-auto">
+                        <span>Prosseguir</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </section>
+
+            <!-- ===================================================================== -->
+            <!-- SEÇÃO 2 – INSCRIÇÃO DE CHAPA (PRESIDÊNCIA E VICE-PRESIDÊNCIA)         -->
+            <!-- ===================================================================== -->
+            <section id="section-2" class="hidden bg-white rounded-2xl form-card-shadow border border-slate-200/80 p-6 sm:p-8 transition-all">
+                <div class="border-b border-slate-200 pb-4 mb-6">
+                    <span class="text-xs font-bold uppercase tracking-wider text-undf-navy">Seção 2 • Modalidade Chapa</span>
+                    <h2 class="font-display text-lg sm:text-xl font-bold text-undf-navy mt-0.5">
+                        INSCRIÇÃO DE CHAPA (PRESIDÊNCIA E VICE-PRESIDÊNCIA)
+                    </h2>
+                </div>
+
+                <!-- Subbloco: Presidência -->
+                <div class="bg-slate-50/80 border border-slate-200/80 rounded-xl p-5 sm:p-6 mb-6">
+                    <div class="flex items-center gap-2.5 mb-4 pb-2.5 border-b border-slate-200">
+                        <span class="w-7 h-7 rounded-lg bg-undf-navy text-white flex items-center justify-center text-xs font-bold">1</span>
+                        <h3 class="font-display font-bold text-base text-undf-navy">Dados do(a) candidato(a) à Presidência</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div class="md:col-span-2">
+                            <label for="pres_nome" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                                2. Nome completo do(a) candidato(a) à Presidência <span class="text-red-600">*</span>
+                            </label>
+                            <input type="text" id="pres_nome" name="pres_nome" placeholder="Digite o nome completo sem abreviações" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-undf-navy focus:ring-2 focus:ring-undf-navy/20 outline-none transition-all text-sm">
+                        </div>
+
+                        <div>
+                            <label for="pres_matricula" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                                3. Número de matrícula do(a) candidato(a) à Presidência <span class="text-red-600">*</span>
+                            </label>
+                            <input type="text" id="pres_matricula" name="pres_matricula" placeholder="Ex.: 2024100123" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-undf-navy focus:ring-2 focus:ring-undf-navy/20 outline-none transition-all text-sm">
+                        </div>
+
+                        <div>
+                            <label for="pres_telefone" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                                5. Telefone para contato <span class="text-red-600">*</span>
+                            </label>
+                            <input type="tel" id="pres_telefone" name="pres_telefone" oninput="maskPhone(this)" maxlength="15" placeholder="(61) 99999-9999" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-undf-navy focus:ring-2 focus:ring-undf-navy/20 outline-none transition-all text-sm">
+                        </div>
+
+                        <div class="md:col-span-2">
+                            <label for="pres_email" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                                4. E-mail institucional ou endereço eletrônico para contato <span class="text-red-600">*</span>
+                            </label>
+                            <input type="email" id="pres_email" name="pres_email" placeholder="nome.sobrenome@aluno.undf.edu.br" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-undf-navy focus:ring-2 focus:ring-undf-navy/20 outline-none transition-all text-sm">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Subbloco: Vice-Presidência -->
+                <div class="bg-slate-50/80 border border-slate-200/80 rounded-xl p-5 sm:p-6 mb-6">
+                    <div class="flex items-center gap-2.5 mb-4 pb-2.5 border-b border-slate-200">
+                        <span class="w-7 h-7 rounded-lg bg-undf-blue text-white flex items-center justify-center text-xs font-bold">2</span>
+                        <h3 class="font-display font-bold text-base text-undf-navy">Dados do(a) candidato(a) à Vice-Presidência</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div class="md:col-span-2">
+                            <label for="vice_nome" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                                6. Nome completo do(a) candidato(a) à Vice-Presidência <span class="text-red-600">*</span>
+                            </label>
+                            <input type="text" id="vice_nome" name="vice_nome" placeholder="Digite o nome completo sem abreviações" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-undf-navy focus:ring-2 focus:ring-undf-navy/20 outline-none transition-all text-sm">
+                        </div>
+
+                        <div>
+                            <label for="vice_matricula" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                                7. Número de matrícula do(a) candidato(a) à Vice-Presidência <span class="text-red-600">*</span>
+                            </label>
+                            <input type="text" id="vice_matricula" name="vice_matricula" placeholder="Ex.: 2024100456" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-undf-navy focus:ring-2 focus:ring-undf-navy/20 outline-none transition-all text-sm">
+                        </div>
+
+                        <div>
+                            <label for="vice_telefone" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                                9. Telefone para contato <span class="text-red-600">*</span>
+                            </label>
+                            <input type="tel" id="vice_telefone" name="vice_telefone" oninput="maskPhone(this)" maxlength="15" placeholder="(61) 99999-9999" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-undf-navy focus:ring-2 focus:ring-undf-navy/20 outline-none transition-all text-sm">
+                        </div>
+
+                        <div class="md:col-span-2">
+                            <label for="vice_email" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                                8. E-mail institucional ou endereço eletrônico para contato <span class="text-red-600">*</span>
+                            </label>
+                            <input type="email" id="vice_email" name="vice_email" placeholder="nome.sobrenome@aluno.undf.edu.br" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-undf-navy focus:ring-2 focus:ring-undf-navy/20 outline-none transition-all text-sm">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Subbloco: Identificação da Chapa -->
+                <div class="bg-slate-50/80 border border-slate-200/80 rounded-xl p-5 sm:p-6 space-y-5">
+                    <div class="flex items-center gap-2.5 pb-2.5 border-b border-slate-200">
+                        <span class="w-7 h-7 rounded-lg bg-undf-green text-white flex items-center justify-center text-xs font-bold">3</span>
+                        <h3 class="font-display font-bold text-base text-undf-navy">Identificação da chapa</h3>
+                    </div>
+
+                    <div>
+                        <label for="chapa_nome" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                            10. Nome ou identificação da chapa <span class="text-red-600">*</span>
+                        </label>
+                        <input type="text" id="chapa_nome" name="chapa_nome" placeholder="Ex.: Chapa Renova Economia UnDF" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-undf-navy focus:ring-2 focus:ring-undf-navy/20 outline-none transition-all text-sm bg-white">
+                    </div>
+
+                    <div>
+                        <label for="chapa_pdf" class="block text-sm font-semibold text-slate-800 mb-1">
+                            11. Apresentação da proposta de gestão <span class="text-red-600">*</span>
+                        </label>
+                        <p class="text-xs text-slate-600 mb-2.5">
+                            Anexe o Plano de Gestão da chapa, contendo as principais propostas, objetivos e ações planejadas para o mandato. (Formato exclusivo: <strong>.PDF</strong>, máximo <strong>10 MB</strong>)
+                        </p>
+
+                        <!-- Dropzone customizado para PDF -->
+                        <div id="pdf-dropzone" class="relative border-2 border-dashed border-slate-300 hover:border-undf-navy bg-white rounded-xl p-5 text-center transition-all cursor-pointer">
+                            <input type="file" id="chapa_pdf" name="chapa_pdf" accept=".pdf,application/pdf" onchange="handlePdfUpload(this)" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer">
+                            <div id="pdf-placeholder" class="flex flex-col items-center justify-center space-y-2 pointer-events-none">
+                                <div class="w-10 h-10 rounded-full bg-blue-50 text-undf-navy flex items-center justify-center">
+                                    <i data-lucide="file-up" class="w-5 h-5"></i>
+                                </div>
+                                <p class="text-sm font-semibold text-slate-700">Clique para selecionar ou arraste o arquivo PDF aqui</p>
+                                <p class="text-xs text-slate-400">Apenas documentos PDF (máx. 10 MB)</p>
+                            </div>
+                                <p class="text-sm font-semibold text-slate-700">Clique para selecionar ou arraste o arquivo PDF aqui</p>
+                                <p class="text-xs text-slate-400">Apenas documentos PDF (máx. 15 MB)</p>
+                            </div>
+
+                            <!-- Feedback visual do arquivo anexado -->
+                            <div id="pdf-selected-box" class="hidden flex items-center justify-between bg-emerald-50 border border-emerald-200 rounded-lg p-3 text-left">
+                                <div class="flex items-center gap-3 overflow-hidden">
+                                    <div class="w-9 h-9 rounded-lg bg-undf-green text-white flex items-center justify-center shrink-0">
+                                        <i data-lucide="file-check-2" class="w-5 h-5"></i>
+                                    </div>
+                                    <div class="truncate">
+                                        <p id="pdf-file-name" class="text-sm font-bold text-slate-800 truncate">plano_de_gestao.pdf</p>
+                                        <p id="pdf-file-size" class="text-xs text-emerald-700 font-medium">Documento PDF válido anexado</p>
+                                    </div>
+                                </div>
+                                <button type="button" onclick="removePdfFile(event)" class="relative z-10 p-1.5 text-slate-500 hover:text-red-600 hover:bg-red-50 rounded-lg transition-colors" title="Remover arquivo">
+                                    <i data-lucide="trash-2" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="chapa_resumo" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                            12. Resumo das principais propostas da chapa <span class="text-red-600">*</span>
+                        </label>
+                        <textarea id="chapa_resumo" name="chapa_resumo" rows="5" placeholder="Descreva de forma objetiva os eixos centrais e principais compromissos da chapa..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-undf-navy focus:ring-2 focus:ring-undf-navy/20 outline-none transition-all text-sm bg-white"></textarea>
+                    </div>
+                </div>
+
+                <!-- Botões de Navegação Seção 2 -->
+                <div class="mt-8 pt-5 border-t border-slate-100 flex flex-col-reverse sm:flex-row justify-between gap-3">
+                    <button type="button" onclick="goToSection(1)" class="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-5 py-3 rounded-xl transition-all cursor-pointer">
+                        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                        <span>Voltar</span>
+                    </button>
+                    <button type="button" onclick="validateAndGoFromSection2()" class="inline-flex items-center justify-center gap-2 bg-undf-navy hover:bg-undf-blue text-white font-semibold px-6 py-3 rounded-xl shadow-sm transition-all cursor-pointer">
+                        <span>Prosseguir para Declarações</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </section>
+
+            <!-- ===================================================================== -->
+            <!-- SEÇÃO 3 – CANDIDATURA INDIVIDUAL AO CONSELHO DO CAMPUS                -->
+            <!-- ===================================================================== -->
+            <section id="section-3" class="hidden bg-white rounded-2xl form-card-shadow border border-slate-200/80 p-6 sm:p-8 transition-all">
+                <div class="border-b border-slate-200 pb-4 mb-6">
+                    <span class="text-xs font-bold uppercase tracking-wider text-undf-green">Seção 3 • Modalidade Individual</span>
+                    <h2 class="font-display text-lg sm:text-xl font-bold text-undf-navy mt-0.5">
+                        CANDIDATURA INDIVIDUAL AO CONSELHO DO CAMPUS
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div class="md:col-span-2">
+                        <label for="cons_nome" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                            13. Nome completo do(a) candidato(a) <span class="text-red-600">*</span>
+                        </label>
+                        <input type="text" id="cons_nome" name="cons_nome" placeholder="Digite seu nome completo sem abreviações" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-undf-green focus:ring-2 focus:ring-undf-green/20 outline-none transition-all text-sm">
+                    </div>
+
+                    <div>
+                        <label for="cons_matricula" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                            14. Número de matrícula <span class="text-red-600">*</span>
+                        </label>
+                        <input type="text" id="cons_matricula" name="cons_matricula" placeholder="Ex.: 2024100789" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-undf-green focus:ring-2 focus:ring-undf-green/20 outline-none transition-all text-sm">
+                    </div>
+
+                    <div>
+                        <label for="cons_telefone" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                            16. Telefone para contato <span class="text-red-600">*</span>
+                        </label>
+                        <input type="tel" id="cons_telefone" name="cons_telefone" oninput="maskPhone(this)" maxlength="15" placeholder="(61) 99999-9999" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-undf-green focus:ring-2 focus:ring-undf-green/20 outline-none transition-all text-sm">
+                    </div>
+
+                    <div class="md:col-span-2">
+                        <label for="cons_email" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                            15. E-mail institucional ou endereço eletrônico para contato <span class="text-red-600">*</span>
+                        </label>
+                        <input type="email" id="cons_email" name="cons_email" placeholder="nome.sobrenome@aluno.undf.edu.br" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-undf-green focus:ring-2 focus:ring-undf-green/20 outline-none transition-all text-sm">
+                    </div>
+
+                    <div class="md:col-span-2">
+                        <label for="cons_motivacao" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                            17. Apresente brevemente sua motivação para integrar o Conselho do Campus <span class="text-red-600">*</span>
+                        </label>
+                        <textarea id="cons_motivacao" name="cons_motivacao" rows="4" placeholder="Explique as razões que motivam sua candidatura à representação estudantil no Conselho do Campus Ceilândia..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-undf-green focus:ring-2 focus:ring-undf-green/20 outline-none transition-all text-sm"></textarea>
+                    </div>
+
+                    <div class="md:col-span-2">
+                        <label for="cons_contribuicoes" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                            18. Quais contribuições pretende oferecer ao Conselho do Campus? <span class="text-red-600">*</span>
+                        </label>
+                        <textarea id="cons_contribuicoes" name="cons_contribuicoes" rows="4" placeholder="Detalhe suas propostas, pautas prioritárias e como pretende atuar em prol dos discentes de Ciências Econômicas..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-undf-green focus:ring-2 focus:ring-undf-green/20 outline-none transition-all text-sm"></textarea>
+                    </div>
+                </div>
+
+                <!-- Botões de Navegação Seção 3 -->
+                <div class="mt-8 pt-5 border-t border-slate-100 flex flex-col-reverse sm:flex-row justify-between gap-3">
+                    <button type="button" onclick="goToSection(1)" class="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-5 py-3 rounded-xl transition-all cursor-pointer">
+                        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                        <span>Voltar</span>
+                    </button>
+                    <button type="button" onclick="validateAndGoFromSection3()" class="inline-flex items-center justify-center gap-2 bg-undf-navy hover:bg-undf-blue text-white font-semibold px-6 py-3 rounded-xl shadow-sm transition-all cursor-pointer">
+                        <span>Prosseguir para Declarações</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </section>
+
+            <!-- ===================================================================== -->
+            <!-- SEÇÃO 4 – DECLARAÇÕES E COMPROMISSOS                                  -->
+            <!-- ===================================================================== -->
+            <section id="section-4" class="hidden bg-white rounded-2xl form-card-shadow border border-slate-200/80 p-6 sm:p-8 transition-all">
+                <div class="border-b border-slate-200 pb-4 mb-6">
+                    <span class="text-xs font-bold uppercase tracking-wider text-undf-gold">Seção 4 • Termos Obrigatórios</span>
+                    <h2 class="font-display text-lg sm:text-xl font-bold text-undf-navy mt-0.5">
+                        DECLARAÇÕES E COMPROMISSOS
+                    </h2>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-1.5">
+                        Esta seção deverá ser respondida por todos os candidatos, independentemente da modalidade de inscrição.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- Pergunta 19 -->
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/90 hover:border-slate-300 transition-colors">
+                        <p class="text-sm font-medium text-slate-800 mb-3">
+                            <strong>19.</strong> Declaro que estou regularmente matriculado(a) no curso de Bacharelado em Ciências Econômicas e vinculado(a) ao Campus Ceilândia da UnDF. <span class="text-red-600">*</span>
+                        </p>
+                        <label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+                            <input type="checkbox" id="decl_19" name="decl_19" class="w-4 h-4 rounded text-undf-navy focus:ring-undf-navy border-slate-300">
+                            <span class="text-sm font-semibold text-undf-navy">Sim, confirmo a declaração.</span>
+                        </label>
+                    </div>
+
+                    <!-- Pergunta 20 -->
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/90 hover:border-slate-300 transition-colors">
+                        <p class="text-sm font-medium text-slate-800 mb-3">
+                            <strong>20.</strong> Declaro que as informações fornecidas neste formulário são verdadeiras e de minha inteira responsabilidade. <span class="text-red-600">*</span>
+                        </p>
+                        <label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+                            <input type="checkbox" id="decl_20" name="decl_20" class="w-4 h-4 rounded text-undf-navy focus:ring-undf-navy border-slate-300">
+                            <span class="text-sm font-semibold text-undf-navy">Sim, confirmo a declaração.</span>
+                        </label>
+                    </div>
+
+                    <!-- Pergunta 21 -->
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/90 hover:border-slate-300 transition-colors">
+                        <p class="text-sm font-medium text-slate-800 mb-3">
+                            <strong>21.</strong> Declaro estar ciente das disposições do Edital Eleitoral e comprometo-me a respeitar as regras estabelecidas para o processo eleitoral. <span class="text-red-600">*</span>
+                        </p>
+                        <label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+                            <input type="checkbox" id="decl_21" name="decl_21" class="w-4 h-4 rounded text-undf-navy focus:ring-undf-navy border-slate-300">
+                            <span class="text-sm font-semibold text-undf-navy">Sim, estou de acordo.</span>
+                        </label>
+                    </div>
+
+                    <!-- Pergunta 22 -->
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/90 hover:border-slate-300 transition-colors">
+                        <p class="text-sm font-medium text-slate-800 mb-3">
+                            <strong>22.</strong> Declaro estar ciente de que a inscrição estará sujeita à análise e homologação pela Comissão Eleitoral. <span class="text-red-600">*</span>
+                        </p>
+                        <label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+                            <input type="checkbox" id="decl_22" name="decl_22" class="w-4 h-4 rounded text-undf-navy focus:ring-undf-navy border-slate-300">
+                            <span class="text-sm font-semibold text-undf-navy">Sim, estou de acordo.</span>
+                        </label>
+                    </div>
+
+                    <!-- Pergunta 23 -->
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/90 hover:border-slate-300 transition-colors">
+                        <p class="text-sm font-medium text-slate-800 mb-3">
+                            <strong>23.</strong> Declaro estar ciente de que não poderei concorrer simultaneamente em modalidades distintas de candidatura. <span class="text-red-600">*</span>
+                        </p>
+                        <label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+                            <input type="checkbox" id="decl_23" name="decl_23" class="w-4 h-4 rounded text-undf-navy focus:ring-undf-navy border-slate-300">
+                            <span class="text-sm font-semibold text-undf-navy">Sim, estou de acordo.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Botões de Navegação Seção 4 -->
+                <div class="mt-8 pt-5 border-t border-slate-100 flex flex-col-reverse sm:flex-row justify-between gap-3">
+                    <button type="button" onclick="backFromSection4()" class="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-5 py-3 rounded-xl transition-all cursor-pointer">
+                        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                        <span>Voltar</span>
+                    </button>
+                    <button type="button" onclick="validateAndGoFromSection4()" class="inline-flex items-center justify-center gap-2 bg-undf-navy hover:bg-undf-blue text-white font-semibold px-6 py-3 rounded-xl shadow-sm transition-all cursor-pointer">
+                        <span>Prosseguir para Finalização</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </section>
+
+            <!-- ===================================================================== -->
+            <!-- SEÇÃO 5 – FINALIZAÇÃO                                                 -->
+            <!-- ===================================================================== -->
+            <section id="section-5" class="hidden bg-white rounded-2xl form-card-shadow border border-slate-200/80 p-6 sm:p-8 transition-all">
+                <div class="border-b border-slate-200 pb-4 mb-6">
+                    <span class="text-xs font-bold uppercase tracking-wider text-undf-navy">Seção 5 • Conclusão</span>
+                    <h2 class="font-display text-lg sm:text-xl font-bold text-undf-navy mt-0.5">
+                        FINALIZAÇÃO
+                    </h2>
+                </div>
+
+                <div class="space-y-4">
+                    <label class="block text-sm sm:text-base font-semibold text-slate-800">
+                        24. Confirma o envio da candidatura para análise da Comissão Eleitoral? <span class="text-red-600">*</span>
+                    </label>
+
+                    <div class="space-y-3 pt-1">
+                        <label class="flex items-center gap-3 p-4 rounded-xl border-2 border-slate-200 cursor-pointer hover:bg-slate-50 transition-all has-[:checked]:border-undf-green has-[:checked]:bg-emerald-50/40">
+                            <input type="radio" name="confirmacao_envio" value="sim" onchange="handleFinalDecision(this.value)" class="w-4 h-4 text-undf-green focus:ring-undf-green border-slate-300">
+                            <span class="text-sm sm:text-base font-semibold text-slate-900">Sim, confirmo o envio da inscrição.</span>
+                        </label>
+
+                        <label class="flex items-center gap-3 p-4 rounded-xl border-2 border-slate-200 cursor-pointer hover:bg-slate-50 transition-all has-[:checked]:border-amber-500 has-[:checked]:bg-amber-50/40">
+                            <input type="radio" name="confirmacao_envio" value="nao" onchange="handleFinalDecision(this.value)" class="w-4 h-4 text-amber-600 focus:ring-amber-500 border-slate-300">
+                            <span class="text-sm sm:text-base font-semibold text-slate-900">Não, desejo revisar as informações antes do envio.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Painel de Revisão (Exibido quando marca "Não, desejo revisar...") -->
+                <div id="review-panel" class="hidden mt-6 bg-amber-50/70 border border-amber-200 rounded-2xl p-5 sm:p-6">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-4 border-b border-amber-200">
+                        <div class="flex items-center gap-2.5">
+                            <i data-lucide="clipboard-list" class="w-5 h-5 text-amber-700"></i>
+                            <h3 class="font-display font-bold text-base text-amber-950">Resumo das Informações Preenchidas</h3>
+                        </div>
+                        <button type="button" onclick="editFromReview()" class="inline-flex items-center justify-center gap-1.5 bg-amber-600 hover:bg-amber-700 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-lg shadow-sm transition-all cursor-pointer">
+                            <i data-lucide="edit-3" class="w-4 h-4"></i>
+                            <span>Voltar e Editar Dados</span>
+                        </button>
+                    </div>
+
+                    <div id="review-content" class="space-y-4 text-xs sm:text-sm text-slate-800">
+                        <!-- Conteúdo dinâmico inserido via JS -->
+                    </div>
+                </div>
+
+                <!-- Botões de Navegação Seção 5 -->
+                <div class="mt-8 pt-5 border-t border-slate-100 flex flex-col-reverse sm:flex-row justify-between gap-3">
+                    <button type="button" onclick="goToSection(4)" class="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-5 py-3 rounded-xl transition-all cursor-pointer">
+                        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                        <span>Voltar</span>
+                    </button>
+
+                    <button type="submit" id="btn-submit-form" disabled class="inline-flex items-center justify-center gap-2 bg-undf-green hover:bg-emerald-800 disabled:bg-slate-300 disabled:text-slate-500 disabled:cursor-not-allowed text-white font-bold px-7 py-3.5 rounded-xl shadow-md transition-all cursor-pointer">
+                        <i data-lucide="send" class="w-4 h-4"></i>
+                        <span>Enviar Inscrição de Candidatura</span>
+                    </button>
+                </div>
+            </section>
+        </form>
+
+        <!-- ===================================================================== -->
+        <!-- TELA DE CONFIRMAÇÃO APÓS O ENVIO (PROTOCOLO OFICIAL)                  -->
+        <!-- ===================================================================== -->
+        <section id="confirmation-screen" class="hidden bg-white rounded-2xl form-card-shadow border border-slate-200 overflow-hidden print-only-container">
+            <div class="bg-undf-green text-white p-6 sm:p-8 text-center">
+                <div class="w-16 h-16 rounded-full bg-white/15 border border-white/30 flex items-center justify-center mx-auto mb-4">
+                    <i data-lucide="check-circle-2" class="w-9 h-9 text-white"></i>
+                </div>
+                <span class="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-white/15 text-emerald-100 mb-2">
+                    Registro Concluído
+                </span>
+                <h2 class="font-display text-xl sm:text-2xl font-extrabold">
+                    Comprovante de Recebimento de Inscrição
+                </h2>
+                <p class="text-emerald-100 text-xs sm:text-sm mt-1">
+                    Eleições do Centro Acadêmico de Economia – CAEcon-Ceilândia | 2026 (UnDF)
+                </p>
+            </div>
+
+            <div class="p-6 sm:p-8 space-y-6">
+                <!-- Aviso de Modo Demonstração (aparece apenas se APPS_SCRIPT_URL não foi configurada) -->
+                <div id="demo-mode-banner" class="hidden bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-xl text-xs sm:text-sm text-amber-900 no-print">
+                    <p class="font-bold">⚠️ Modo de Demonstração Local Ativo</p>
+                    <p class="mt-1">A constante <code>APPS_SCRIPT_URL</code> ainda não foi substituída pela URL do Web App do Google Apps Script. Os dados desta simulação não foram gravados na planilha oficial.</p>
+                </div>
+
+                <!-- Card de Protocolo -->
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div>
+                        <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-400">Número de Protocolo</span>
+                        <span id="protocol-number" class="font-mono font-bold text-base sm:text-lg text-undf-navy">CAECON-2026-0000</span>
+                    </div>
+                    <div>
+                        <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-400">Data e Hora do Registro</span>
+                        <span id="protocol-datetime" class="font-semibold text-sm text-slate-800">--/--/2026 às --:--</span>
+                    </div>
+                    <div>
+                        <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-400">Modalidade Registrada</span>
+                        <span id="protocol-modality" class="font-semibold text-sm text-undf-green">--</span>
+                    </div>
+                </div>
+
+                <!-- Mensagem Oficial Exata Solicitada -->
+                <div class="bg-blue-50/50 border-l-4 border-undf-navy rounded-r-xl p-5 sm:p-6 space-y-3 text-slate-800 text-sm sm:text-base leading-relaxed">
+                    <p class="font-semibold text-undf-navy">
+                        Sua inscrição foi recebida pela Comissão Eleitoral do CAEcon-Ceilândia.
+                    </p>
+                    <p>
+                        A candidatura passará por análise dos requisitos previstos no Edital Eleitoral. A confirmação do recebimento não representa homologação automática da candidatura.
+                    </p>
+                    <p>
+                        Acompanhe os canais oficiais de comunicação para consultar a publicação da lista preliminar de candidaturas homologadas.
+                    </p>
+                    <p class="pt-2 font-bold text-undf-navy border-t border-slate-200/80">
+                        Comissão Eleitoral do CAEcon-Ceilândia – 2026
+                    </p>
+                </div>
+
+                <!-- Resumo sintético do registro no comprovante -->
+                <div class="border border-slate-200 rounded-xl p-4 sm:p-5">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Dados Sintéticos da Candidatura</h3>
+                    <div id="receipt-summary" class="space-y-2 text-xs sm:text-sm text-slate-700"></div>
+                </div>
+
+                <!-- Ações do Comprovante -->
+                <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-3 no-print">
+                    <button type="button" onclick="window.print()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-undf-navy hover:bg-undf-blue text-white font-semibold px-6 py-3 rounded-xl shadow-sm transition-all cursor-pointer">
+                        <i data-lucide="printer" class="w-4 h-4"></i>
+                        <span>Imprimir / Salvar Comprovante em PDF</span>
+                    </button>
+
+                    <button type="button" onclick="resetFormToStart()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-5 py-3 rounded-xl transition-all cursor-pointer">
+                        <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+                        <span>Realizar Nova Inscrição</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé Institucional -->
+    <footer class="bg-white border-t border-slate-200 py-6 px-4 text-center text-xs text-slate-500 no-print">
+        <div class="max-w-4xl mx-auto space-y-1">
+            <p class="font-semibold text-slate-700">Centro Acadêmico de Economia – CAEcon-Ceilândia • Universidade do Distrito Federal (UnDF)</p>
+            <p>Comissão Eleitoral 2026 • Todos os dados são tratados em conformidade com a LGPD e o Edital Eleitoral vigente.</p>
+        </div>
+    </footer>
+
+    <!-- Lógica Completa do Formulário -->
+    <script>
+        // =========================================================================
+        // CONFIGURAÇÃO DE INTEGRAÇÃO COM GOOGLE SHEETS E GOOGLE DRIVE (APPS SCRIPT)
+        // Cole abaixo a URL gerada ao implantar o Web App no Google Apps Script:
+        // =========================================================================
+        const APPS_SCRIPT_URL = "COLE_AQUI_A_URL_DO_SEU_WEB_APP_APPS_SCRIPT";
+
+        // Inicializar ícones Lucide
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+        });
+
+        let selectedModality = null; // 'chapa' ou 'conselho'
+        let uploadedPdfFile = null;
+        let isSubmitting = false;
+
+        // Máscara automática para telefone (61) 99999-9999
+        function maskPhone(input) {
+            let v = input.value.replace(/\D/g, '');
+            if (v.length > 11) v = v.slice(0, 11);
+            if (v.length > 6) {
+                input.value = `(${v.slice(0, 2)}) ${v.slice(2, 7)}-${v.slice(7)}`;
+            } else if (v.length > 2) {
+                input.value = `(${v.slice(0, 2)}) ${v.slice(2)}`;
+            } else if (v.length > 0) {
+                input.value = `(${v}`;
+            }
+        }
+
+        // Exibir / Ocultar alerta de erro
+        function showError(msg) {
+            const banner = document.getElementById('validation-banner');
+            const text = document.getElementById('validation-message');
+            text.textContent = msg;
+            banner.classList.remove('hidden');
+            banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function hideError() {
+            document.getElementById('validation-banner').classList.add('hidden');
+        }
+// ... existing code ... -->
+        // Upload de arquivo PDF na Seção 2
+        function handlePdfUpload(input) {
+            hideError();
+            const file = input.files[0];
+            if (!file) return;
+
+            const isPdf = file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf');
+            if (!isPdf) {
+                input.value = '';
+                uploadedPdfFile = null;
+                showError('Formato inválido. Anexe exclusivamente um arquivo no formato .PDF.');
+                return;
+            }
+
+            // Limite de 10 MB para garantir estabilidade na conversão Base64 e envio via Apps Script
+            if (file.size > 10 * 1024 * 1024) {
+                input.value = '';
+                uploadedPdfFile = null;
+                showError('O arquivo excede o limite máximo de 10 MB. Por favor, comprima o PDF e tente novamente.');
+                return;
+            }
+
+            uploadedPdfFile = file;
+            document.getElementById('pdf-placeholder').classList.add('hidden');
+            document.getElementById('pdf-selected-box').classList.remove('hidden');
+            document.getElementById('pdf-file-name').textContent = file.name;
+            const sizeKB = (file.size / 1024).toFixed(1);
+            const sizeText = file.size > 1024 * 1024
+                ? `${(file.size / (1024 * 1024)).toFixed(2)} MB • PDF anexado com sucesso`
+                : `${sizeKB} KB • PDF anexado com sucesso`;
+            document.getElementById('pdf-file-size').textContent = sizeText;
+        }
+
+        function removePdfFile(event) {
+            event.preventDefault();
+            event.stopPropagation();
+            const input = document.getElementById('chapa_pdf');
+            input.value = '';
+            uploadedPdfFile = null;
+            document.getElementById('pdf-selected-box').classList.add('hidden');
+            document.getElementById('pdf-placeholder').classList.remove('hidden');
+        }
+
+        // Converter arquivo File em string Base64 pura (sem o prefixo data:application/pdf;base64,)
+        function fileToBase64(file) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onload = () => {
+                    const result = reader.result || '';
+                    const base64Data = result.includes(',') ? result.split(',')[1] : result;
+                    resolve(base64Data);
+                };
+                reader.onerror = (error) => reject(error);
+                reader.readAsDataURL(file);
+            });
+        }
+// ... existing code ... -->
+        // Voltar para editar a partir do painel de revisão
+        function editFromReview() {
+            const radios = document.getElementsByName('confirmacao_envio');
+            radios.forEach(r => r.checked = false);
+            document.getElementById('review-panel').classList.add('hidden');
+            if (selectedModality === 'chapa') {
+                goToSection(2);
+            } else {
+                goToSection(3);
+            }
+        }
+
+        // Submissão Final do Formulário com Integração ao Google Apps Script
+        document.getElementById('caecon-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            if (isSubmitting) return;
+            hideError();
+
+            const confirmChoice = document.querySelector('input[name="confirmacao_envio"]:checked');
+            if (!confirmChoice || confirmChoice.value !== 'sim') {
+                showError('Para enviar a inscrição, selecione "Sim, confirmo o envio da inscrição." na questão 24.');
+                return;
+            }
+
+            const submitBtn = document.getElementById('btn-submit-form');
+            const originalBtnHtml = submitBtn.innerHTML;
+
+            // Ativar estado de carregamento
+            isSubmitting = true;
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `
+                <svg class="animate-spin h-4 w-4 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+                <span>Enviando inscrição e PDF para a Comissão...</span>
+            `;
+
+            try {
+                // Gerar número de protocolo e data/hora
+                const now = new Date();
+                const randomDigits = Math.floor(100000 + Math.random() * 900000);
+                const protocol = `CAECON-2026-${randomDigits}`;
+                const formattedDate = now.toLocaleDateString('pt-BR');
+                const formattedTime = now.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+                const timestampStr = `${formattedDate} ${formattedTime}`;
+
+                // Converter PDF para Base64 se for modalidade Chapa
+                let pdfBase64 = '';
+                let pdfFileName = '';
+                if (selectedModality === 'chapa' && uploadedPdfFile) {
+                    pdfBase64 = await fileToBase64(uploadedPdfFile);
+                    pdfFileName = uploadedPdfFile.name;
+                }
+
+                // Montar objeto JSON completo com todas as respostas
+                const payload = {
+                    protocolo: protocol,
+                    timestamp: timestampStr,
+                    modalidade: selectedModality === 'chapa'
+                        ? 'Chapa – Presidência e Vice-Presidência'
+                        : 'Candidatura individual – Conselho do Campus',
+                    modalidadeCodigo: selectedModality,
+                    // Dados Chapa (Seção 2)
+                    pres_nome: document.getElementById('pres_nome').value.trim(),
+                    pres_matricula: document.getElementById('pres_matricula').value.trim(),
+                    pres_email: document.getElementById('pres_email').value.trim(),
+                    pres_telefone: document.getElementById('pres_telefone').value.trim(),
+                    vice_nome: document.getElementById('vice_nome').value.trim(),
+                    vice_matricula: document.getElementById('vice_matricula').value.trim(),
+                    vice_email: document.getElementById('vice_email').value.trim(),
+                    vice_telefone: document.getElementById('vice_telefone').value.trim(),
+                    chapa_nome: document.getElementById('chapa_nome').value.trim(),
+                    chapa_resumo: document.getElementById('chapa_resumo').value.trim(),
+                    pdfFileName: pdfFileName,
+                    pdfBase64: pdfBase64,
+                    // Dados Conselho (Seção 3)
+                    cons_nome: document.getElementById('cons_nome').value.trim(),
+                    cons_matricula: document.getElementById('cons_matricula').value.trim(),
+                    cons_email: document.getElementById('cons_email').value.trim(),
+                    cons_telefone: document.getElementById('cons_telefone').value.trim(),
+                    cons_motivacao: document.getElementById('cons_motivacao').value.trim(),
+                    cons_contribuicoes: document.getElementById('cons_contribuicoes').value.trim(),
+                    // Declarações (Seção 4)
+                    declaracoes_confirmadas: 'Sim (Itens 19 a 23 confirmados)',
+                    confirmacao_envio: 'Sim, confirmo o envio da inscrição.'
+                };
+
+                let drivePdfUrl = '';
+                const isUrlConfigured = APPS_SCRIPT_URL &&
+                    APPS_SCRIPT_URL !== 'COLE_AQUI_A_URL_DO_SEU_WEB_APP_APPS_SCRIPT' &&
+                    APPS_SCRIPT_URL.startsWith('https://');
+
+                if (isUrlConfigured) {
+                    const response = await fetch(APPS_SCRIPT_URL, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'text/plain;charset=utf-8'
+                        },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (!response.ok) {
+                        throw new Error(`Erro HTTP ${response.status} ao comunicar com o servidor.`);
+                    }
+
+                    const result = await response.json();
+                    if (result.status !== 'success') {
+                        throw new Error(result.message || 'O servidor não confirmou o salvamento dos dados.');
+                    }
+
+                    drivePdfUrl = result.pdfUrl || '';
+                    document.getElementById('demo-mode-banner').classList.add('hidden');
+                } else {
+                    // Fallback para demonstração caso a URL ainda não tenha sido configurada
+                    await new Promise(resolve => setTimeout(resolve, 800));
+                    document.getElementById('demo-mode-banner').classList.remove('hidden');
+                }
+
+                // Preencher dados do Comprovante Oficial
+                document.getElementById('protocol-number').textContent = protocol;
+                document.getElementById('protocol-datetime').textContent = `${formattedDate} às ${formattedTime}`;
+
+                const receiptSummary = document.getElementById('receipt-summary');
+                if (selectedModality === 'chapa') {
+                    document.getElementById('protocol-modality').textContent = 'Chapa – Presidência e Vice-Presidência';
+                    const pdfLinkHtml = drivePdfUrl
+                        ? `<a href="${escapeHtml(drivePdfUrl)}" target="_blank" rel="noopener noreferrer" class="text-undf-blue underline font-semibold hover:text-undf-navy">Visualizar PDF salvo no Drive</a>`
+                        : `${escapeHtml(pdfFileName)}`;
+
+                    receiptSummary.innerHTML = `
+                        <p><strong>Chapa:</strong> ${escapeHtml(payload.chapa_nome)}</p>
+                        <p><strong>Presidência:</strong> ${escapeHtml(payload.pres_nome)} (Matrícula: ${escapeHtml(payload.pres_matricula)})</p>
+                        <p><strong>Vice-Presidência:</strong> ${escapeHtml(payload.vice_nome)} (Matrícula: ${escapeHtml(payload.vice_matricula)})</p>
+                        <p><strong>Plano de Gestão Anexado:</strong> ${pdfLinkHtml}</p>
+                    `;
+                } else {
+                    document.getElementById('protocol-modality').textContent = 'Candidatura Individual – Conselho do Campus';
+                    receiptSummary.innerHTML = `
+                        <p><strong>Candidato(a):</strong> ${escapeHtml(payload.cons_nome)}</p>
+                        <p><strong>Matrícula:</strong> ${escapeHtml(payload.cons_matricula)}</p>
+                        <p><strong>E-mail de Contato:</strong> ${escapeHtml(payload.cons_email)}</p>
+                    `;
+                }
+
+                // Ocultar formulário e barra de progresso, mostrar tela oficial de confirmação
+                document.getElementById('caecon-form').classList.add('hidden');
+                document.getElementById('progress-wrapper').classList.add('hidden');
+                document.getElementById('confirmation-screen').classList.remove('hidden');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            } catch (err) {
+                console.error('Erro no envio da inscrição:', err);
+                showError(`Não foi possível concluir o envio da inscrição (${err.message}). Verifique sua conexão com a internet e clique novamente em "Enviar Inscrição de Candidatura".`);
+            } finally {
+                isSubmitting = false;
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalBtnHtml;
+                lucide.createIcons();
+            }
+        });
+
+        // Reiniciar formulário para uma nova inscrição
+        function resetFormToStart() {
+            document.getElementById('caecon-form').reset();
+            selectedModality = null;
+            uploadedPdfFile = null;
+            document.getElementById('pdf-selected-box').classList.add('hidden');
+            document.getElementById('pdf-placeholder').classList.remove('hidden');
+            document.getElementById('review-panel').classList.add('hidden');
+            document.getElementById('demo-mode-banner').classList.add('hidden');
+            document.getElementById('btn-submit-form').disabled = true;
+
+            document.getElementById('confirmation-screen').classList.add('hidden');
+            document.getElementById('progress-wrapper').classList.remove('hidden');
+            document.getElementById('caecon-form').classList.remove('hidden');
+            goToSection(1);
+        }
+    </script>
+</body>
+</html>
